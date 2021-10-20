@@ -1,0 +1,1 @@
+(c) DevSquad 2021
