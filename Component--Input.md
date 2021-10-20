@@ -38,9 +38,10 @@ Component  Input
     </div>
 
 
-* Name => ,,,
-* Sjsjs=> ,,
+type => type of input ex: [passowrd, name, email...]
+Name => Name of input ex: Full Name
+[...]
 
 Exemple Usage.
 
-`<x-input :name="Tal Tal"` />
+`<x-input :type="text" :name="full_name"` />
